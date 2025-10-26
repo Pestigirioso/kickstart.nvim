@@ -239,3 +239,12 @@ sudo pacman -S --noconfirm --needed gcc make git ripgrep fd unzip neovim
 ```
 </details>
 
+
+---
+Para usar haskell: Luego de instalar GHcup:
+1. Instalar ghc
+2. en el archivo ~/.stack/config.yaml, agregar la línea:
+
+```yaml
+system-ghc: true
+```
